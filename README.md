@@ -63,6 +63,17 @@ https://carbon.now.sh
 
 
 
+Orkas
+
+
+Free desktop workspace for reviewable repository tasks. Model use may incur provider charges.
+
+
+https://orkas.ai/agents/product-developer/?source=gh_tishardevres
+
+
+
+
 Learning Resources
 
 
